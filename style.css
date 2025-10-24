@@ -1,0 +1,753 @@
+.desktop {
+  background-color: #d7d7d7;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 8031px;
+  position: relative;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 376px;
+  left: calc(50.00% - 405px);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #030303;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .descargar {
+  position: absolute;
+  top: 0;
+  left: 533px;
+  width: 469px;
+  height: 421px;
+  aspect-ratio: 1;
+}
+
+.desktop .img {
+  position: absolute;
+  top: 157px;
+  left: 0;
+  width: 372px;
+  height: 593px;
+  aspect-ratio: 1;
+}
+
+.desktop .image {
+  position: absolute;
+  top: 2455px;
+  left: 141px;
+  width: 525px;
+  height: 349px;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+
+.desktop .descargar-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 652px;
+  height: 393px;
+  aspect-ratio: 0.86;
+}
+
+.desktop .nombres {
+  position: absolute;
+  width: 774px;
+  height: 18px;
+  left: 406px;
+  top: 516px;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 18px;
+  color: #000000;
+}
+
+.desktop .de-que-se-trata {
+  position: absolute;
+  top: 657px;
+  left: 143px;
+  width: 1156px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .span {
+  font-weight: 500;
+}
+
+.desktop .text-wrapper-2 {
+  font-size: 20px;
+}
+
+.desktop .cinemetrics-un-sitio {
+  position: absolute;
+  top: 772px;
+  left: calc(50.00% - 578px);
+  width: 1156px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-3 {
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-4 {
+  font-style: italic;
+}
+
+.desktop .frederick-brodbeck {
+  position: absolute;
+  top: 2455px;
+  left: 722px;
+  width: 579px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 2838px;
+  left: 218px;
+  width: 371px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .explicaci-n-t-cnica {
+  position: absolute;
+  top: 3110px;
+  left: 140px;
+  width: 693px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-5 {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.desktop .cinemetrics-analiza {
+  top: 3321px;
+  left: 141px;
+  width: 550px;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .el-proyecto-se {
+  position: absolute;
+  top: 3321px;
+  left: 745px;
+  width: 548px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .representaci-n-num {
+  position: absolute;
+  top: 5383px;
+  left: 141px;
+  width: 1159px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-6 {
+  font-weight: 600;
+}
+
+.desktop .p {
+  position: absolute;
+  top: 5157px;
+  left: 140px;
+  width: 1100px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-7 {
+  top: 5904px;
+  left: 144px;
+  width: 1158px;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  top: 5792px;
+  left: 140px;
+  width: 1158px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .bibliograf-a-https {
+  position: absolute;
+  top: 6142px;
+  left: 144px;
+  width: 1848px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-9 {
+  text-decoration: underline;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 1013px;
+  left: calc(50.00% - 580px);
+  width: 1160px;
+  height: 656px;
+  background-color: #393939;
+}
+
+.desktop .vector {
+  position: absolute;
+  top: 4507px;
+  left: 245px;
+  width: 392px;
+  height: 217px;
+}
+
+.desktop .vector-2 {
+  position: absolute;
+  top: 4811px;
+  left: 245px;
+  width: 401px;
+  height: 212px;
+}
+
+.desktop .vector-3 {
+  position: absolute;
+  top: 4289px;
+  left: 541px;
+  width: 229px;
+  height: 125px;
+}
+
+.desktop .vector-4 {
+  position: absolute;
+  top: 4786px;
+  left: 431px;
+  width: 231px;
+  height: 123px;
+}
+
+.desktop .vector-5 {
+  position: absolute;
+  top: 4626px;
+  left: 436px;
+  width: 229px;
+  height: 127px;
+}
+
+.desktop .vector-6 {
+  position: absolute;
+  top: 4081px;
+  left: 544px;
+  width: 221px;
+  height: 156px;
+}
+
+.desktop .vector-7 {
+  position: absolute;
+  top: 4202px;
+  left: 552px;
+  width: 230px;
+  height: 92px;
+}
+
+.desktop .software-python {
+  position: absolute;
+  top: 4237px;
+  left: 438px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  top: 4261px;
+  left: 708px;
+  transform: rotate(4.75deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 4151px;
+  left: 691px;
+  transform: rotate(-20.76deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  top: 4355px;
+  left: 643px;
+  transform: rotate(27.33deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .vector-8 {
+  position: absolute;
+  top: 4168px;
+  left: 1042px;
+  width: 233px;
+  height: 106px;
+}
+
+.desktop .vector-9 {
+  position: absolute;
+  top: 3990px;
+  left: 1007px;
+  width: 148px;
+  height: 226px;
+}
+
+.desktop .vector-10 {
+  position: absolute;
+  top: 4323px;
+  left: 1030px;
+  width: 222px;
+  height: 158px;
+}
+
+.desktop .vector-11 {
+  position: absolute;
+  top: 4063px;
+  left: 1029px;
+  width: 212px;
+  height: 177px;
+}
+
+.desktop .vector-12 {
+  position: absolute;
+  top: 4285px;
+  left: 1043px;
+  width: 229px;
+  height: 92px;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 4064px;
+  left: 1050px;
+  transform: rotate(-52.64deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  top: 4305px;
+  left: 1136px;
+  width: 125px;
+  height: 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform: rotate(14.66deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  top: 4129px;
+  left: 1081px;
+  width: 144px;
+  height: 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform: rotate(-29.65deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  top: 4213px;
+  left: 1107px;
+  width: 155px;
+  height: 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform: rotate(-5.86deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-17 {
+  position: absolute;
+  top: 4382px;
+  left: 1090px;
+  width: 139px;
+  height: 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform: rotate(40.39deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-18 {
+  position: absolute;
+  top: 4254px;
+  left: 910px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-19 {
+  position: absolute;
+  top: 4657px;
+  left: 1172px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .arrow {
+  position: absolute;
+  top: 4247px;
+  left: 802px;
+  width: 84px;
+  height: 37px;
+}
+
+.desktop .text-wrapper-20 {
+  position: absolute;
+  top: 4727px;
+  left: 696px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-21 {
+  position: absolute;
+  top: 4755px;
+  left: 671px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-22 {
+  position: absolute;
+  top: 4799px;
+  left: 714px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-23 {
+  position: absolute;
+  top: 4697px;
+  left: 459px;
+  transform: rotate(12.02deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-24 {
+  position: absolute;
+  top: 4823px;
+  left: 458px;
+  transform: rotate(-10.51deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-25 {
+  position: absolute;
+  top: 4638px;
+  left: 271px;
+  transform: rotate(11.02deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .otorga-instrucciones {
+  position: absolute;
+  top: 4732px;
+  left: 244px;
+  transform: rotate(-0.05deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .interacci-n-y {
+  position: absolute;
+  top: 4873px;
+  left: 282px;
+  width: 100px;
+  transform: rotate(-8.91deg);
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #d7d7d7;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .vector-13 {
+  position: absolute;
+  top: 4685px;
+  left: 324px;
+  width: 19px;
+  height: 38px;
+}
+
+.desktop .vector-14 {
+  position: absolute;
+  top: 4422px;
+  left: 1037px;
+  width: 21px;
+  height: 60px;
+}
+
+.desktop .vector-15 {
+  position: absolute;
+  top: 4802px;
+  left: 327px;
+  width: 21px;
+  height: 38px;
+}
+
+.desktop .vector-16 {
+  position: absolute;
+  top: 4686px;
+  left: 854px;
+  width: 80px;
+  height: 96px;
+}
+
+.desktop .image-2 {
+  position: absolute;
+  top: 4495px;
+  left: 856px;
+  width: 266px;
+  height: 178px;
+  aspect-ratio: 1.49;
+}
+
+.desktop .captura-de-pantalla {
+  position: absolute;
+  top: 4718px;
+  left: 1027px;
+  width: 274px;
+  height: 132px;
+  aspect-ratio: 2.07;
+  object-fit: cover;
+}
+
+.desktop .image-3 {
+  position: absolute;
+  top: 4148px;
+  left: 175px;
+  width: 186px;
+  height: 142px;
+  aspect-ratio: 1.31;
+  object-fit: cover;
+}
+
+.desktop .image-4 {
+  position: absolute;
+  top: 4004px;
+  left: 60px;
+  width: 433px;
+  height: 429px;
+  aspect-ratio: 1.05;
+}
+
+.desktop .video {
+  position: absolute;
+  top: 1013px;
+  left: calc(29.9% - 273px);
+  width: 546px;
+}
+
+.desktop .image-5 {
+  position: absolute;
+  top: 1744px;
+  left: calc(50.00% - 378px);
+  width: 755px;
+  height: 615px;
+  aspect-ratio: 1.23;
+  object-fit: cover;
+}
+
+.desktop .descargar-3 {
+ position: absolute;
+  top: -400px;
+  left: 450px;
+  
+}
+
+.desktop .descargar-4 {
+  position: absolute;
+  top: 346px;
+  left: 950px;
+  width: 950px;
+  height: 500px;
+}
+
+
+
